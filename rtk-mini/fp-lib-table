@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PTS815")(type "KiCad")(uri "/home/kalyan/Documents/electrical/rtk/standard-libs/footprint/PTS815.pretty")(options "")(descr ""))
+  (lib (name "WAGO")(type "KiCad")(uri "/home/kalyan/Documents/electrical/rtk/standard-libs/footprint/WAGO.pretty")(options "")(descr ""))
+)
